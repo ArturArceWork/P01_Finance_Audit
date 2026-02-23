@@ -1,0 +1,17 @@
+# Archivo: config/settings.yaml
+
+database:
+  source: "Northwind"
+  target: "DWH_P01_Finance_Audit"
+
+# Tablas que vamos a extraer (Tablas crudas)
+tables:
+  orders: "dbo.Orders"
+  details: "dbo.[Order Details]"
+  products: "dbo.Products"
+  customers: "dbo.Customers"
+  employees: "dbo.Employees"
+
+# Configuración de Pandas
+pandas:
+  chunksize: 1000  # Procesar de 1000 en 1000 filas si la data es muy grande
